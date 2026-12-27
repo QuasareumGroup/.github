@@ -27,11 +27,6 @@ stays in the file that made the original claim, with the reason. The repository'
 rules were each paid for by a real error, and the git history shows the failures as well as
 the results. That is deliberate: work that only shows successes cannot be audited.
 
-## Infrastructure
-
-**[perplog](https://perplog.com)** — multi-venue orderflow capture and analytics for
-Hyperliquid. The research above runs on its tape; the tape is validated by the research.
-
 ---
 
 *Contact: contact@quasareum.com*
